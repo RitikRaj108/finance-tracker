@@ -17,7 +17,7 @@
 
 ---
 
-# 🎉 Finance Tracker - Local Development
+# 🎉 Finance Tracker - Local Development - slight slow due to USA server and 1 core instance - its hosting posgres(docker) as well as server
 
 **🚀 [http://localhost:5173](http://localhost:5173)**
 
